@@ -19,9 +19,8 @@ data/processed/*
 !data/processed/.gitkeep
 
 # Trained models, metrics, and generated plots
-artifacts/
+artifacts/.torch_cache/
 checkpoints/
-*.pt
 *.pth
 *.joblib
 *.pkl

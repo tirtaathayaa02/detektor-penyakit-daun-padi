@@ -1,0 +1,239 @@
+{
+  "model_name": "baseline_random_forest",
+  "class_names": [
+    "bacterial_blight",
+    "brown_spot",
+    "healthy",
+    "leaf_blast",
+    "leaf_scald",
+    "narrow_brown_spot"
+  ],
+  "num_features": 202,
+  "split_sizes": {
+    "train": 541,
+    "val": 116,
+    "test": 116
+  },
+  "val_metrics": {
+    "accuracy": 0.6896551724137931,
+    "precision_macro": 0.7068347953216375,
+    "recall_macro": 0.700656881526557,
+    "f1_macro": 0.7022210095303315,
+    "precision_weighted": 0.6941923774954627,
+    "recall_weighted": 0.6896551724137931,
+    "f1_weighted": 0.6905082384334285,
+    "num_samples": 116,
+    "confusion_matrix": [
+      [
+        14,
+        1,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        18,
+        1,
+        8,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        12,
+        1,
+        0
+      ],
+      [
+        4,
+        4,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        13
+      ]
+    ],
+    "per_class_report": {
+      "bacterial_blight": {
+        "precision": 0.7368421052631579,
+        "recall": 0.8235294117647058,
+        "f1-score": 0.7777777777777778,
+        "support": 17.0
+      },
+      "brown_spot": {
+        "precision": 0.6,
+        "recall": 0.6206896551724138,
+        "f1-score": 0.6101694915254238,
+        "support": 29.0
+      },
+      "healthy": {
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1-score": 0.9375,
+        "support": 16.0
+      },
+      "leaf_blast": {
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1-score": 0.6,
+        "support": 20.0
+      },
+      "leaf_scald": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1-score": 0.5,
+        "support": 16.0
+      },
+      "narrow_brown_spot": {
+        "precision": 0.8666666666666667,
+        "recall": 0.7222222222222222,
+        "f1-score": 0.7878787878787878,
+        "support": 18.0
+      },
+      "accuracy": 0.6896551724137931,
+      "macro avg": {
+        "precision": 0.7068347953216375,
+        "recall": 0.700656881526557,
+        "f1-score": 0.7022210095303315,
+        "support": 116.0
+      },
+      "weighted avg": {
+        "precision": 0.6941923774954627,
+        "recall": 0.6896551724137931,
+        "f1-score": 0.6905082384334285,
+        "support": 116.0
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6637931034482759,
+    "precision_macro": 0.6648148148148149,
+    "recall_macro": 0.6668397914721443,
+    "f1_macro": 0.6630520425525496,
+    "precision_weighted": 0.6618773946360154,
+    "recall_weighted": 0.6637931034482759,
+    "f1_weighted": 0.6601058062028894,
+    "num_samples": 116,
+    "confusion_matrix": [
+      [
+        10,
+        1,
+        2,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        19,
+        1,
+        4,
+        0,
+        4
+      ],
+      [
+        1,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        7,
+        1,
+        11,
+        0,
+        0
+      ],
+      [
+        3,
+        1,
+        0,
+        0,
+        11,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1,
+        3,
+        10
+      ]
+    ],
+    "per_class_report": {
+      "bacterial_blight": {
+        "precision": 0.625,
+        "recall": 0.5555555555555556,
+        "f1-score": 0.5882352941176471,
+        "support": 18.0
+      },
+      "brown_spot": {
+        "precision": 0.6333333333333333,
+        "recall": 0.6785714285714286,
+        "f1-score": 0.6551724137931034,
+        "support": 28.0
+      },
+      "healthy": {
+        "precision": 0.8,
+        "recall": 0.9411764705882353,
+        "f1-score": 0.8648648648648649,
+        "support": 17.0
+      },
+      "leaf_blast": {
+        "precision": 0.6875,
+        "recall": 0.55,
+        "f1-score": 0.6111111111111112,
+        "support": 20.0
+      },
+      "leaf_scald": {
+        "precision": 0.6875,
+        "recall": 0.6875,
+        "f1-score": 0.6875,
+        "support": 16.0
+      },
+      "narrow_brown_spot": {
+        "precision": 0.5555555555555556,
+        "recall": 0.5882352941176471,
+        "f1-score": 0.5714285714285714,
+        "support": 17.0
+      },
+      "accuracy": 0.6637931034482759,
+      "macro avg": {
+        "precision": 0.6648148148148149,
+        "recall": 0.6668397914721443,
+        "f1-score": 0.6630520425525496,
+        "support": 116.0
+      },
+      "weighted avg": {
+        "precision": 0.6618773946360154,
+        "recall": 0.6637931034482759,
+        "f1-score": 0.6601058062028894,
+        "support": 116.0
+      }
+    }
+  }
+}
