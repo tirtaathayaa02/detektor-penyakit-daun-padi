@@ -1,0 +1,19 @@
+# Core numerical & data utilities
+numpy>=1.26.0,<3.0.0
+pandas>=2.1.0,<3.0.0
+Pillow>=10.0.0,<12.0.0
+joblib>=1.3.0,<2.0.0
+
+# Classical ML baseline & evaluation metrics
+scikit-learn>=1.4.0,<2.0.0
+matplotlib>=3.8.0,<4.0.0
+
+# Deep Learning (PyTorch + torchvision stack)
+torch>=2.2.0,<3.0.0
+torchvision>=0.17.0,<1.0.0
+
+# Web interface
+streamlit>=1.32.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0
